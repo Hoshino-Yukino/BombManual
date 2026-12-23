@@ -159,24 +159,20 @@ export const MODULES: Module[] = [
 <table class="wof">
   <thead><tr><th>显示</th><th>读取位置</th><th>显示</th><th>读取位置</th></tr></thead>
   <tbody>
-    <tr><td>是</td><td>左上</td><td>您</td><td>左上</td></tr>
-    <tr><td>一</td><td>右上</td><td>你的</td><td>右上</td></tr>
-    <tr><td>显示</td><td>左中</td><td>您的</td><td>左中</td></tr>
-    <tr><td>好</td><td>右中</td><td>他们</td><td>右中</td></tr>
-    <tr><td>说</td><td>左下</td><td>它们的</td><td>左下</td></tr>
-    <tr><td>没有</td><td>右下</td><td>她们的</td><td>右下</td></tr>
-    <tr><td>（空白）</td><td>左上</td><td>他们的</td><td>左上</td></tr>
-    <tr><td>空</td><td>右上</td><td>戏</td><td>右上</td></tr>
-    <tr><td>没</td><td>左中</td><td>西</td><td>左中</td></tr>
-    <tr><td>灯</td><td>右中</td><td>喜</td><td>右中</td></tr>
-    <tr><td>等</td><td>左下</td><td></td><td></td></tr>
-    <tr><td>瞪</td><td>右下</td><td></td><td></td></tr>
-    <tr><td>动</td><td>左上</td><td></td><td></td></tr>
-    <tr><td>东</td><td>右上</td><td></td><td></td></tr>
-    <tr><td>当</td><td>左中</td><td></td><td></td></tr>
-    <tr><td>稍等</td><td>右中</td><td></td><td></td></tr>
-    <tr><td>你</td><td>左下</td><td></td><td></td></tr>
-    <tr><td>泥</td><td>右下</td><td></td><td></td></tr>
+    <tr><td>是</td><td>左中</td><td>当</td><td>左下</td></tr>
+    <tr><td>一</td><td>右上</td><td>稍等</td><td>右下</td></tr>
+    <tr><td>显示</td><td>右下</td><td>你</td><td>右中</td></tr>
+    <tr><td>好</td><td>右上</td><td>泥</td><td>右下</td></tr>
+    <tr><td>说</td><td>右下</td><td>您</td><td>右中</td></tr>
+    <tr><td>没有</td><td>左中</td><td>你的</td><td>右中</td></tr>
+    <tr><td>（空白）</td><td>左下</td><td>您的</td><td>左上</td></tr>
+    <tr><td>空</td><td>右中</td><td>他们</td><td>右下</td></tr>
+    <tr><td>没</td><td>右下</td><td>它们的</td><td>左下</td></tr>
+    <tr><td>灯</td><td>左中</td><td>她们的</td><td>右中</td></tr>
+    <tr><td>等</td><td>右下</td><td>他们的</td><td>左中</td></tr>
+    <tr><td>瞪</td><td>右中</td><td>戏</td><td>右下</td></tr>
+    <tr><td>动</td><td>右中</td><td>西</td><td>右上</td></tr>
+    <tr><td>东</td><td>左下</td><td>喜</td><td>右下</td></tr>
   </tbody>
 </table>
 <h3>第 2 步：按标签查下表，按下该行<b>最先出现</b>的词所在的按钮</h3>
@@ -302,9 +298,9 @@ export const MODULES: Module[] = [
     <tr><td>是</td><td>否</td><td>是</td><td>否</td><td><b>C</b></td></tr>
     <tr><td>是</td><td>否</td><td>是</td><td>是</td><td><b>B</b></td></tr>
     <tr><td>是</td><td>是</td><td>否</td><td>否</td><td><b>S</b></td></tr>
-    <tr><td>是</td><td>是</td><td>否</td><td>是</td><td><b>P</b></td></tr>
-    <tr><td>是</td><td>是</td><td>是</td><td>否</td><td><b>D</b></td></tr>
-    <tr><td>是</td><td>是</td><td>是</td><td>是</td><td><b>B</b></td></tr>
+    <tr><td>是</td><td>是</td><td>否</td><td>是</td><td><b>S</b></td></tr>
+    <tr><td>是</td><td>是</td><td>是</td><td>否</td><td><b>P</b></td></tr>
+    <tr><td>是</td><td>是</td><td>是</td><td>是</td><td><b>D</b></td></tr>
   </tbody>
 </table>
 <h3>指令字母</h3>
@@ -419,24 +415,20 @@ export const MODULES: Module[] = [
     body: `
 <p>旋钮可拧向 4 个方向。计时器到 0 时，旋钮必须指向<b>正确方向</b>。正确方向由 12 个 LED 的开关配置决定（<b>X = 亮</b>）。所有方向均相对"上"标记，注意旋钮可能已被旋转。</p>
 <div class="knobs-grid">
-  <figure><figcaption>向上</figcaption><pre>X · X X
-X X X X · X
-X · X · X
-X X · X X</pre></figure>
-  <figure><figcaption>向下</figcaption><pre>X X · X
-X X X X · X
-X · X · X
-· X · X</pre></figure>
-  <figure><figcaption>向左</figcaption><pre>· X ·
-X · X X X
-· X ·
-X X ·</pre></figure>
+  <figure><figcaption>向上</figcaption><pre>· · X · X X
+X X X X · X</pre><span class="or">或</span><pre>X · X · X ·
+· X X · X X</pre></figure>
+  <figure><figcaption>向下</figcaption><pre>· X X · · X
+X X X X · X</pre><span class="or">或</span><pre>X · X · X ·
+· X · · · X</pre></figure>
+  <figure><figcaption>向左</figcaption><pre>· · · · X ·
+X · · X X X</pre><span class="or">或</span><pre>· · · · X ·
+· · · X X ·</pre></figure>
   <figure><figcaption>向右</figcaption><pre>X · X X X X
-X X X · X
-X · X X
-X X X · X</pre></figure>
+X X X · X ·</pre><span class="or">或</span><pre>X · X X · ·
+X X X · X ·</pre></figure>
 </div>
-<p class="note">LED 配置为示意排布，请以模块实际亮灯图样比对。</p>`,
+<p class="note">每个方向有两种可能的配置，符合任意一种即可。每张图为 2 行 × 6 列，对应模块上的 12 个 LED；<b>·</b> 表示未亮。</p>`,
   },
 
   // ---------------- 附录 ----------------

@@ -117,6 +117,8 @@ a:hover { text-decoration: underline; }
 .knobs-grid figure { margin: 0; background: var(--bg-3); border: 1px solid var(--line); border-radius: 8px; padding: 10px; text-align: center; }
 .knobs-grid figcaption { color: var(--accent); font-weight: 600; margin-bottom: 6px; }
 .knobs-grid pre { margin: 0; font-family: ui-monospace, Menlo, monospace; letter-spacing: .3em; line-height: 1.5; }
+.knobs-grid .or { display: block; margin: 6px 0; color: var(--muted); font-size: 13px; }
+@media (max-width: 480px) { .knobs-grid pre { letter-spacing: 0; } }
 
 /* color chips */
 .chip { display: inline-block; padding: 1px 7px; border-radius: 6px; font-size: .9em; font-weight: 700; color: #11161d; }
